@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tebak Data provinsi</title>
+<meta name="description" content="Game tebak provinsi mana yang angkanya lebih tinggi, pakai data resmi BPS untuk 38 provinsi Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/gaya.css">
+</head>
+<body>
+
+<main id="game" class="jalan" aria-label="Game Tebak Data">
+  <svg class="latar" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle class="matahari" cx="1092" cy="205" r="52"/>
+    <g class="awan"><path d="M120 150c8-30 48-34 60-8 22-14 50 2 46 28H96c-10-8 4-24 24-20z"/><path transform="translate(300 14)" d="M640 92c6-22 36-26 46-6 18-10 38 2 34 20h-100c-6-6 4-18 20-14z"/></g>
+    <path class="gunung-jauh" d="M0 470C120 430 190 330 268 262c14-12 30-12 44 0 70 62 128 150 238 190 90-60 150-120 206-164 12-9 26-9 38 0 90 74 200 160 406 190v230H0z"/>
+    <path class="gunung-gelap" d="M290 253c8-3 15-1 22 9 70 62 128 150 238 190-130-8-190-60-226-110-10-16-28-60-34-89zM775 281c7 0 13 2 19 7 90 74 200 160 406 190-210 4-330-60-380-120-16-20-36-50-45-77z"/>
+    <path class="bukit" d="M0 520c160-50 330-46 520-8s420 34 680-22v210H0z"/>
+    <g class="sawah">
+      <path class="s1" d="M0 548c210-40 420-22 600 4s400 22 600-14v162H0z"/>
+      <path class="s2" d="M0 576c230-32 430-14 610 6s400 16 590-10v128H0z"/>
+      <path class="s3" d="M0 602c240-22 440-8 620 6s400 10 580-4v96H0z"/>
+    </g>
+    <g class="kelapa" id="kelapa">
+      <path class="batang" d="M96 610c4-70 0-120 22-178l9 3c-17 56-12 108-15 175z"/>
+      <path class="daun" d="M122 434c-30-26-62-22-82 4 28-10 54-8 82-4zM122 434c-14-36-42-48-70-38 30 4 50 16 70 38zM122 434c6-38 36-54 64-44-28 6-46 20-64 44zM122 434c32-22 62-14 76 14-24-14-48-16-76-14zM122 434c22 10 34 32 28 58-6-24-14-40-28-58zM122 434c-24 8-36 28-32 54 8-24 16-38 32-54z"/>
+    </g>
+    <use href="#kelapa" transform="translate(1236 40) scale(-.9 .93)"/>
+  </svg>
+
+  <header>
+    <h1>Tebak Data</h1>
+    <label class="topik" for="topik">Topik
+      <select id="topik"></select>
+    </label>
+    <p class="skor"><span id="skor">0</span> benar <span class="rekor" id="rekor"></span></p>
+  </header>
+
+  <section id="ronde">
+    <h2 id="tanya" tabindex="-1"></h2>
+    <p id="ket-tanya"></p>
+    <div class="gapura">
+      <div class="tiang"></div>
+      <div class="palang"></div>
+      <div class="papan">
+        <button class="rambu" id="kiri" type="button"></button>
+        <button class="rambu" id="kanan" type="button"></button>
+      </div>
+    </div>
+    <div class="hasil">
+      <p id="hasil" role="status"></p>
+      <button class="utama" id="lanjut" type="button" hidden>Lanjut</button>
+    </div>
+  </section>
+
+  <section id="akhir" hidden>
+    <h2 id="akhir-judul" tabindex="-1"></h2>
+    <p id="akhir-ket"></p>
+    <div class="aksi">
+      <button class="utama" id="ulang" type="button">Main lagi</button>
+      <button class="kedua" id="salin" type="button">Salin hasil</button>
+    </div>
+    <ol id="rekap"></ol>
+  </section>
+
+  <div class="aspal">
+    <ol id="patok" aria-label="Kemajuan ronde"></ol>
+    <svg id="motor" viewBox="0 0 120 92" aria-hidden="true">
+      <ellipse cx="60" cy="87" rx="52" ry="4" fill="#0004"/>
+      <g class="roda"><circle cx="24" cy="70" r="16" fill="#16191d"/><circle cx="24" cy="70" r="9" fill="#c9d0d6"/><path d="M24 61v18M15 70h18" stroke="#5b646c" stroke-width="2"/></g>
+      <g class="roda"><circle cx="96" cy="70" r="16" fill="#16191d"/><circle cx="96" cy="70" r="9" fill="#c9d0d6"/><path d="M96 61v18M87 70h18" stroke="#5b646c" stroke-width="2"/></g>
+      <path d="M24 70l20-2h24l12-30 16 32" fill="none" stroke="#39424a" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M12 52c8-8 22-10 34-6l14 14h10l8-26 10 2-6 30c-1 5-5 8-10 8H44c-4-12-18-18-32-22z" fill="#d7263d"/>
+      <path d="M12 52c8-8 22-10 34-6l5 5c-14-3-28-3-39 1z" fill="#f2566a"/>
+      <path d="M14 46c10-6 24-7 36-2l-2 5c-12-3-24-3-34 1z" fill="#20252a"/>
+      <path d="M76 34l14-6M88 26l6 4" stroke="#20252a" stroke-width="4" stroke-linecap="round"/>
+      <path d="M88 38l9 3-2 7-9-3z" fill="#ffe9a8"/>
+      <path d="M38 44l18 2 4 18 8 2v5H54l-6-15-14-4z" fill="#27496d"/>
+      <path d="M34 20c8-4 18-2 21 5l-2 22H34c-4-8-4-20 0-27z" fill="#f4f6f8"/>
+      <path d="M34 20c3-1.5 6-2 9-1.8L42 47h-8c-4-8-4-20 0-27z" fill="#d5dbe1"/>
+      <path d="M50 24l14 10 14-3 1 5-16 5-16-9z" fill="#f4f6f8"/>
+      <circle cx="80" cy="33" r="3.5" fill="#b97a50"/>
+      <path d="M52 12h8v8c-3 2-7 1-9-1z" fill="#b97a50"/>
+      <path d="M36 14C35 4 43-1 51 1c6 1 10 6 10 11H48l-1 7c-6 1-10-1-11-5z" fill="#ffc629"/>
+      <path d="M49 12h13l-1 4H49z" fill="#20252a"/>
+    </svg>
+  </div>
+</main>
+
+<section class="data" aria-labelledby="judul-data">
+  <div class="isi">
+    <h2 id="judul-data">Bali punya lebih banyak motor daripada penduduk</h2>
+    <p class="pembuka" id="pembuka"></p>
+    <label class="topik gelap" for="pilih-data">Urutkan 38 provinsi menurut
+      <select id="pilih-data"></select>
+    </label>
+    <ol id="batang"></ol>
+    <p class="kecil" id="sumber-data"></p>
+  </div>
+</section>
+
+<section class="catatan" aria-labelledby="judul-catatan">
+  <div class="isi dua">
+    <div>
+      <h2 id="judul-catatan">Dari mana angkanya</h2>
+      <p>Semua angka disalin dari tabel statistik BPS, dibersihkan dengan skrip Python, lalu dicocokkan lagi dengan total nasional yang dicetak BPS. Tidak ada angka yang ditebak atau diisi sendiri.</p>
+      <ul id="daftar-sumber"></ul>
+    </div>
+    <div>
+      <h2>Yang perlu diingat</h2>
+      <ul>
+        <li>Data kendaraan 2025 masih berstatus angka sementara di BPS, dan sumber aslinya Kepolisian RI.</li>
+        <li>Data 2024 tidak dipakai karena empat provinsi baru di Papua masih digabung dengan provinsi induknya. Data 2025 sudah terpisah untuk 38 provinsi.</li>
+        <li>Motor per 1.000 penduduk adalah hitungan sendiri, yaitu jumlah motor dibagi jumlah penduduk 2025.</li>
+        <li>Pasangan yang nilainya hampir sama tidak dijadikan soal.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script src="js/data.js"></script>
+<script src="js/soal.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>

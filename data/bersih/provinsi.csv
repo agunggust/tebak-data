@@ -1,0 +1,229 @@
+provinsi,pulau,indikator,nilai,satuan,tahun,angka_sementara,turunan,sumber
+Aceh,Sumatera,motor,2590309,unit,2025,ya,tidak,kendaraan_2025
+Sumatera Utara,Sumatera,motor,7169777,unit,2025,ya,tidak,kendaraan_2025
+Sumatera Barat,Sumatera,motor,2584223,unit,2025,ya,tidak,kendaraan_2025
+Riau,Sumatera,motor,4288370,unit,2025,ya,tidak,kendaraan_2025
+Jambi,Sumatera,motor,2582655,unit,2025,ya,tidak,kendaraan_2025
+Sumatera Selatan,Sumatera,motor,3763804,unit,2025,ya,tidak,kendaraan_2025
+Bengkulu,Sumatera,motor,1128153,unit,2025,ya,tidak,kendaraan_2025
+Lampung,Sumatera,motor,3852887,unit,2025,ya,tidak,kendaraan_2025
+Kepulauan Bangka Belitung,Sumatera,motor,1123495,unit,2025,ya,tidak,kendaraan_2025
+Kepulauan Riau,Sumatera,motor,1397762,unit,2025,ya,tidak,kendaraan_2025
+DKI Jakarta,Jawa,motor,9376276,unit,2025,ya,tidak,kendaraan_2025
+Jawa Barat,Jawa,motor,24260590,unit,2025,ya,tidak,kendaraan_2025
+Jawa Tengah,Jawa,motor,19838639,unit,2025,ya,tidak,kendaraan_2025
+DI Yogyakarta,Jawa,motor,2948478,unit,2025,ya,tidak,kendaraan_2025
+Jawa Timur,Jawa,motor,20246077,unit,2025,ya,tidak,kendaraan_2025
+Banten,Jawa,motor,7499678,unit,2025,ya,tidak,kendaraan_2025
+Bali,Bali dan Nusa Tenggara,motor,4756197,unit,2025,ya,tidak,kendaraan_2025
+Nusa Tenggara Barat,Bali dan Nusa Tenggara,motor,2244140,unit,2025,ya,tidak,kendaraan_2025
+Nusa Tenggara Timur,Bali dan Nusa Tenggara,motor,1061305,unit,2025,ya,tidak,kendaraan_2025
+Kalimantan Barat,Kalimantan,motor,3181143,unit,2025,ya,tidak,kendaraan_2025
+Kalimantan Tengah,Kalimantan,motor,1644478,unit,2025,ya,tidak,kendaraan_2025
+Kalimantan Selatan,Kalimantan,motor,2896477,unit,2025,ya,tidak,kendaraan_2025
+Kalimantan Timur,Kalimantan,motor,3209385,unit,2025,ya,tidak,kendaraan_2025
+Kalimantan Utara,Kalimantan,motor,362141,unit,2025,ya,tidak,kendaraan_2025
+Sulawesi Utara,Sulawesi,motor,1005472,unit,2025,ya,tidak,kendaraan_2025
+Sulawesi Tengah,Sulawesi,motor,1470064,unit,2025,ya,tidak,kendaraan_2025
+Sulawesi Selatan,Sulawesi,motor,4719350,unit,2025,ya,tidak,kendaraan_2025
+Sulawesi Tenggara,Sulawesi,motor,1073231,unit,2025,ya,tidak,kendaraan_2025
+Gorontalo,Sulawesi,motor,522293,unit,2025,ya,tidak,kendaraan_2025
+Sulawesi Barat,Sulawesi,motor,446477,unit,2025,ya,tidak,kendaraan_2025
+Maluku,Maluku,motor,395008,unit,2025,ya,tidak,kendaraan_2025
+Maluku Utara,Maluku,motor,370868,unit,2025,ya,tidak,kendaraan_2025
+Papua Barat,Papua,motor,176279,unit,2025,ya,tidak,kendaraan_2025
+Papua Barat Daya,Papua,motor,199916,unit,2025,ya,tidak,kendaraan_2025
+Papua,Papua,motor,420812,unit,2025,ya,tidak,kendaraan_2025
+Papua Selatan,Papua,motor,164074,unit,2025,ya,tidak,kendaraan_2025
+Papua Tengah,Papua,motor,242364,unit,2025,ya,tidak,kendaraan_2025
+Papua Pegunungan,Papua,motor,34773,unit,2025,ya,tidak,kendaraan_2025
+Aceh,Sumatera,motor_per_1000,460.4,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sumatera Utara,Sumatera,motor_per_1000,454.2,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sumatera Barat,Sumatera,motor_per_1000,436.9,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Riau,Sumatera,motor_per_1000,629.6,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Jambi,Sumatera,motor_per_1000,685.3,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sumatera Selatan,Sumatera,motor_per_1000,421.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Bengkulu,Sumatera,motor_per_1000,527.7,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Lampung,Sumatera,motor_per_1000,404.6,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Kepulauan Bangka Belitung,Sumatera,motor_per_1000,724.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Kepulauan Riau,Sumatera,motor_per_1000,631.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+DKI Jakarta,Jawa,motor_per_1000,878.1,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Jawa Barat,Jawa,motor_per_1000,478,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Jawa Tengah,Jawa,motor_per_1000,518.9,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+DI Yogyakarta,Jawa,motor_per_1000,779.7,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Jawa Timur,Jawa,motor_per_1000,481,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Banten,Jawa,motor_per_1000,598.2,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Bali,Bali dan Nusa Tenggara,motor_per_1000,1066.1,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Nusa Tenggara Barat,Bali dan Nusa Tenggara,motor_per_1000,391.6,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Nusa Tenggara Timur,Bali dan Nusa Tenggara,motor_per_1000,184.8,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Kalimantan Barat,Kalimantan,motor_per_1000,551.7,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Kalimantan Tengah,Kalimantan,motor_per_1000,578,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Kalimantan Selatan,Kalimantan,motor_per_1000,670,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Kalimantan Timur,Kalimantan,motor_per_1000,752,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Kalimantan Utara,Kalimantan,motor_per_1000,483.2,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sulawesi Utara,Sulawesi,motor_per_1000,369.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sulawesi Tengah,Sulawesi,motor_per_1000,465.8,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sulawesi Selatan,Sulawesi,motor_per_1000,493.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sulawesi Tenggara,Sulawesi,motor_per_1000,378.3,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Gorontalo,Sulawesi,motor_per_1000,420.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Sulawesi Barat,Sulawesi,motor_per_1000,292.7,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Maluku,Maluku,motor_per_1000,200.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Maluku Utara,Maluku,motor_per_1000,270,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Papua Barat,Papua,motor_per_1000,300,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Papua Barat Daya,Papua,motor_per_1000,314.1,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Papua,Papua,motor_per_1000,392,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Papua Selatan,Papua,motor_per_1000,298.5,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Papua Tengah,Papua,motor_per_1000,162.4,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Papua Pegunungan,Papua,motor_per_1000,23.4,unit per 1.000 orang,2025,ya,ya,kendaraan_2025 + penduduk_2025
+Aceh,Sumatera,penduduk,5626000,orang,2025,tidak,tidak,penduduk_2025
+Sumatera Utara,Sumatera,penduduk,15785800,orang,2025,tidak,tidak,penduduk_2025
+Sumatera Barat,Sumatera,penduduk,5914300,orang,2025,tidak,tidak,penduduk_2025
+Riau,Sumatera,penduduk,6811200,orang,2025,tidak,tidak,penduduk_2025
+Jambi,Sumatera,penduduk,3768500,orang,2025,tidak,tidak,penduduk_2025
+Sumatera Selatan,Sumatera,penduduk,8928500,orang,2025,tidak,tidak,penduduk_2025
+Bengkulu,Sumatera,penduduk,2138000,orang,2025,tidak,tidak,penduduk_2025
+Lampung,Sumatera,penduduk,9522900,orang,2025,tidak,tidak,penduduk_2025
+Kepulauan Bangka Belitung,Sumatera,penduduk,1550800,orang,2025,tidak,tidak,penduduk_2025
+Kepulauan Riau,Sumatera,penduduk,2213500,orang,2025,tidak,tidak,penduduk_2025
+DKI Jakarta,Jawa,penduduk,10678000,orang,2025,tidak,tidak,penduduk_2025
+Jawa Barat,Jawa,penduduk,50759000,orang,2025,tidak,tidak,penduduk_2025
+Jawa Tengah,Jawa,penduduk,38233900,orang,2025,tidak,tidak,penduduk_2025
+DI Yogyakarta,Jawa,penduduk,3781500,orang,2025,tidak,tidak,penduduk_2025
+Jawa Timur,Jawa,penduduk,42089300,orang,2025,tidak,tidak,penduduk_2025
+Banten,Jawa,penduduk,12537400,orang,2025,tidak,tidak,penduduk_2025
+Bali,Bali dan Nusa Tenggara,penduduk,4461300,orang,2025,tidak,tidak,penduduk_2025
+Nusa Tenggara Barat,Bali dan Nusa Tenggara,penduduk,5731100,orang,2025,tidak,tidak,penduduk_2025
+Nusa Tenggara Timur,Bali dan Nusa Tenggara,penduduk,5742600,orang,2025,tidak,tidak,penduduk_2025
+Kalimantan Barat,Kalimantan,penduduk,5766000,orang,2025,tidak,tidak,penduduk_2025
+Kalimantan Tengah,Kalimantan,penduduk,2845000,orang,2025,tidak,tidak,penduduk_2025
+Kalimantan Selatan,Kalimantan,penduduk,4323300,orang,2025,tidak,tidak,penduduk_2025
+Kalimantan Timur,Kalimantan,penduduk,4267600,orang,2025,tidak,tidak,penduduk_2025
+Kalimantan Utara,Kalimantan,penduduk,749400,orang,2025,tidak,tidak,penduduk_2025
+Sulawesi Utara,Sulawesi,penduduk,2721400,orang,2025,tidak,tidak,penduduk_2025
+Sulawesi Tengah,Sulawesi,penduduk,3156100,orang,2025,tidak,tidak,penduduk_2025
+Sulawesi Selatan,Sulawesi,penduduk,9563100,orang,2025,tidak,tidak,penduduk_2025
+Sulawesi Tenggara,Sulawesi,penduduk,2836700,orang,2025,tidak,tidak,penduduk_2025
+Gorontalo,Sulawesi,penduduk,1242200,orang,2025,tidak,tidak,penduduk_2025
+Sulawesi Barat,Sulawesi,penduduk,1525300,orang,2025,tidak,tidak,penduduk_2025
+Maluku,Maluku,penduduk,1970600,orang,2025,tidak,tidak,penduduk_2025
+Maluku Utara,Maluku,penduduk,1373800,orang,2025,tidak,tidak,penduduk_2025
+Papua Barat,Papua,penduduk,587600,orang,2025,tidak,tidak,penduduk_2025
+Papua Barat Daya,Papua,penduduk,636400,orang,2025,tidak,tidak,penduduk_2025
+Papua,Papua,penduduk,1073600,orang,2025,tidak,tidak,penduduk_2025
+Papua Selatan,Papua,penduduk,549700,orang,2025,tidak,tidak,penduduk_2025
+Papua Tengah,Papua,penduduk,1492300,orang,2025,tidak,tidak,penduduk_2025
+Papua Pegunungan,Papua,penduduk,1484900,orang,2025,tidak,tidak,penduduk_2025
+Aceh,Sumatera,kepadatan,99,orang per km²,2025,tidak,tidak,penduduk_2025
+Sumatera Utara,Sumatera,kepadatan,218,orang per km²,2025,tidak,tidak,penduduk_2025
+Sumatera Barat,Sumatera,kepadatan,140,orang per km²,2025,tidak,tidak,penduduk_2025
+Riau,Sumatera,kepadatan,76,orang per km²,2025,tidak,tidak,penduduk_2025
+Jambi,Sumatera,kepadatan,77,orang per km²,2025,tidak,tidak,penduduk_2025
+Sumatera Selatan,Sumatera,kepadatan,103,orang per km²,2025,tidak,tidak,penduduk_2025
+Bengkulu,Sumatera,kepadatan,106,orang per km²,2025,tidak,tidak,penduduk_2025
+Lampung,Sumatera,kepadatan,284,orang per km²,2025,tidak,tidak,penduduk_2025
+Kepulauan Bangka Belitung,Sumatera,kepadatan,93,orang per km²,2025,tidak,tidak,penduduk_2025
+Kepulauan Riau,Sumatera,kepadatan,268,orang per km²,2025,tidak,tidak,penduduk_2025
+DKI Jakarta,Jawa,kepadatan,16155,orang per km²,2025,tidak,tidak,penduduk_2025
+Jawa Barat,Jawa,kepadatan,1370,orang per km²,2025,tidak,tidak,penduduk_2025
+Jawa Tengah,Jawa,kepadatan,1113,orang per km²,2025,tidak,tidak,penduduk_2025
+DI Yogyakarta,Jawa,kepadatan,1193,orang per km²,2025,tidak,tidak,penduduk_2025
+Jawa Timur,Jawa,kepadatan,876,orang per km²,2025,tidak,tidak,penduduk_2025
+Banten,Jawa,kepadatan,1341,orang per km²,2025,tidak,tidak,penduduk_2025
+Bali,Bali dan Nusa Tenggara,kepadatan,798,orang per km²,2025,tidak,tidak,penduduk_2025
+Nusa Tenggara Barat,Bali dan Nusa Tenggara,kepadatan,291,orang per km²,2025,tidak,tidak,penduduk_2025
+Nusa Tenggara Timur,Bali dan Nusa Tenggara,kepadatan,124,orang per km²,2025,tidak,tidak,penduduk_2025
+Kalimantan Barat,Kalimantan,kepadatan,39,orang per km²,2025,tidak,tidak,penduduk_2025
+Kalimantan Tengah,Kalimantan,kepadatan,19,orang per km²,2025,tidak,tidak,penduduk_2025
+Kalimantan Selatan,Kalimantan,kepadatan,116,orang per km²,2025,tidak,tidak,penduduk_2025
+Kalimantan Timur,Kalimantan,kepadatan,34,orang per km²,2025,tidak,tidak,penduduk_2025
+Kalimantan Utara,Kalimantan,kepadatan,11,orang per km²,2025,tidak,tidak,penduduk_2025
+Sulawesi Utara,Sulawesi,kepadatan,188,orang per km²,2025,tidak,tidak,penduduk_2025
+Sulawesi Tengah,Sulawesi,kepadatan,51,orang per km²,2025,tidak,tidak,penduduk_2025
+Sulawesi Selatan,Sulawesi,kepadatan,211,orang per km²,2025,tidak,tidak,penduduk_2025
+Sulawesi Tenggara,Sulawesi,kepadatan,78,orang per km²,2025,tidak,tidak,penduduk_2025
+Gorontalo,Sulawesi,kepadatan,103,orang per km²,2025,tidak,tidak,penduduk_2025
+Sulawesi Barat,Sulawesi,kepadatan,92,orang per km²,2025,tidak,tidak,penduduk_2025
+Maluku,Maluku,kepadatan,43,orang per km²,2025,tidak,tidak,penduduk_2025
+Maluku Utara,Maluku,kepadatan,42,orang per km²,2025,tidak,tidak,penduduk_2025
+Papua Barat,Papua,kepadatan,10,orang per km²,2025,tidak,tidak,penduduk_2025
+Papua Barat Daya,Papua,kepadatan,16,orang per km²,2025,tidak,tidak,penduduk_2025
+Papua,Papua,kepadatan,13,orang per km²,2025,tidak,tidak,penduduk_2025
+Papua Selatan,Papua,kepadatan,5,orang per km²,2025,tidak,tidak,penduduk_2025
+Papua Tengah,Papua,kepadatan,24,orang per km²,2025,tidak,tidak,penduduk_2025
+Papua Pegunungan,Papua,kepadatan,29,orang per km²,2025,tidak,tidak,penduduk_2025
+Aceh,Sumatera,padi,1615200,ton GKG,2025,tidak,tidak,padi_2025
+Sumatera Utara,Sumatera,padi,2752655,ton GKG,2025,tidak,tidak,padi_2025
+Sumatera Barat,Sumatera,padi,1382697,ton GKG,2025,tidak,tidak,padi_2025
+Riau,Sumatera,padi,232071,ton GKG,2025,tidak,tidak,padi_2025
+Jambi,Sumatera,padi,367791,ton GKG,2025,tidak,tidak,padi_2025
+Sumatera Selatan,Sumatera,padi,3627022,ton GKG,2025,tidak,tidak,padi_2025
+Bengkulu,Sumatera,padi,266567,ton GKG,2025,tidak,tidak,padi_2025
+Lampung,Sumatera,padi,3252627,ton GKG,2025,tidak,tidak,padi_2025
+Kepulauan Bangka Belitung,Sumatera,padi,64304,ton GKG,2025,tidak,tidak,padi_2025
+Kepulauan Riau,Sumatera,padi,688,ton GKG,2025,tidak,tidak,padi_2025
+DKI Jakarta,Jawa,padi,1487,ton GKG,2025,tidak,tidak,padi_2025
+Jawa Barat,Jawa,padi,10226654,ton GKG,2025,tidak,tidak,padi_2025
+Jawa Tengah,Jawa,padi,9304063,ton GKG,2025,tidak,tidak,padi_2025
+DI Yogyakarta,Jawa,padi,547510,ton GKG,2025,tidak,tidak,padi_2025
+Jawa Timur,Jawa,padi,10438361,ton GKG,2025,tidak,tidak,padi_2025
+Banten,Jawa,padi,1774017,ton GKG,2025,tidak,tidak,padi_2025
+Bali,Bali dan Nusa Tenggara,padi,587866,ton GKG,2025,tidak,tidak,padi_2025
+Nusa Tenggara Barat,Bali dan Nusa Tenggara,padi,1708619,ton GKG,2025,tidak,tidak,padi_2025
+Nusa Tenggara Timur,Bali dan Nusa Tenggara,padi,968324,ton GKG,2025,tidak,tidak,padi_2025
+Kalimantan Barat,Kalimantan,padi,757829,ton GKG,2025,tidak,tidak,padi_2025
+Kalimantan Tengah,Kalimantan,padi,333429,ton GKG,2025,tidak,tidak,padi_2025
+Kalimantan Selatan,Kalimantan,padi,1179338,ton GKG,2025,tidak,tidak,padi_2025
+Kalimantan Timur,Kalimantan,padi,270867,ton GKG,2025,tidak,tidak,padi_2025
+Kalimantan Utara,Kalimantan,padi,38038,ton GKG,2025,tidak,tidak,padi_2025
+Sulawesi Utara,Sulawesi,padi,265112,ton GKG,2025,tidak,tidak,padi_2025
+Sulawesi Tengah,Sulawesi,padi,920086,ton GKG,2025,tidak,tidak,padi_2025
+Sulawesi Selatan,Sulawesi,padi,5466592,ton GKG,2025,tidak,tidak,padi_2025
+Sulawesi Tenggara,Sulawesi,padi,680820,ton GKG,2025,tidak,tidak,padi_2025
+Gorontalo,Sulawesi,padi,281171,ton GKG,2025,tidak,tidak,padi_2025
+Sulawesi Barat,Sulawesi,padi,386084,ton GKG,2025,tidak,tidak,padi_2025
+Maluku,Maluku,padi,103819,ton GKG,2025,tidak,tidak,padi_2025
+Maluku Utara,Maluku,padi,22642,ton GKG,2025,tidak,tidak,padi_2025
+Papua Barat,Papua,padi,13366,ton GKG,2025,tidak,tidak,padi_2025
+Papua Barat Daya,Papua,padi,830,ton GKG,2025,tidak,tidak,padi_2025
+Papua,Papua,padi,1859,ton GKG,2025,tidak,tidak,padi_2025
+Papua Selatan,Papua,padi,362542,ton GKG,2025,tidak,tidak,padi_2025
+Papua Tengah,Papua,padi,3805,ton GKG,2025,tidak,tidak,padi_2025
+Papua Pegunungan,Papua,padi,346,ton GKG,2025,tidak,tidak,padi_2025
+Aceh,Sumatera,ipm,76.87,poin,2026,tidak,tidak,ipm_2026
+Sumatera Utara,Sumatera,ipm,77.05,poin,2026,tidak,tidak,ipm_2026
+Sumatera Barat,Sumatera,ipm,77.97,poin,2026,tidak,tidak,ipm_2026
+Riau,Sumatera,ipm,76.91,poin,2026,tidak,tidak,ipm_2026
+Jambi,Sumatera,ipm,75.87,poin,2026,tidak,tidak,ipm_2026
+Sumatera Selatan,Sumatera,ipm,75.28,poin,2026,tidak,tidak,ipm_2026
+Bengkulu,Sumatera,ipm,76.41,poin,2026,tidak,tidak,ipm_2026
+Lampung,Sumatera,ipm,74.74,poin,2026,tidak,tidak,ipm_2026
+Kepulauan Bangka Belitung,Sumatera,ipm,76,poin,2026,tidak,tidak,ipm_2026
+Kepulauan Riau,Sumatera,ipm,81.12,poin,2026,tidak,tidak,ipm_2026
+DKI Jakarta,Jawa,ipm,85.88,poin,2026,tidak,tidak,ipm_2026
+Jawa Barat,Jawa,ipm,76.62,poin,2026,tidak,tidak,ipm_2026
+Jawa Tengah,Jawa,ipm,75.31,poin,2026,tidak,tidak,ipm_2026
+DI Yogyakarta,Jawa,ipm,83.43,poin,2026,tidak,tidak,ipm_2026
+Jawa Timur,Jawa,ipm,76.84,poin,2026,tidak,tidak,ipm_2026
+Banten,Jawa,ipm,77.95,poin,2026,tidak,tidak,ipm_2026
+Bali,Bali dan Nusa Tenggara,ipm,80.03,poin,2026,tidak,tidak,ipm_2026
+Nusa Tenggara Barat,Bali dan Nusa Tenggara,ipm,74.73,poin,2026,tidak,tidak,ipm_2026
+Nusa Tenggara Timur,Bali dan Nusa Tenggara,ipm,70.54,poin,2026,tidak,tidak,ipm_2026
+Kalimantan Barat,Kalimantan,ipm,72.95,poin,2026,tidak,tidak,ipm_2026
+Kalimantan Tengah,Kalimantan,ipm,75.45,poin,2026,tidak,tidak,ipm_2026
+Kalimantan Selatan,Kalimantan,ipm,76.79,poin,2026,tidak,tidak,ipm_2026
+Kalimantan Timur,Kalimantan,ipm,80.09,poin,2026,tidak,tidak,ipm_2026
+Kalimantan Utara,Kalimantan,ipm,74.81,poin,2026,tidak,tidak,ipm_2026
+Sulawesi Utara,Sulawesi,ipm,76.99,poin,2026,tidak,tidak,ipm_2026
+Sulawesi Tengah,Sulawesi,ipm,73.69,poin,2026,tidak,tidak,ipm_2026
+Sulawesi Selatan,Sulawesi,ipm,76.66,poin,2026,tidak,tidak,ipm_2026
+Sulawesi Tenggara,Sulawesi,ipm,75.19,poin,2026,tidak,tidak,ipm_2026
+Gorontalo,Sulawesi,ipm,73.47,poin,2026,tidak,tidak,ipm_2026
+Sulawesi Barat,Sulawesi,ipm,71.96,poin,2026,tidak,tidak,ipm_2026
+Maluku,Maluku,ipm,74.91,poin,2026,tidak,tidak,ipm_2026
+Maluku Utara,Maluku,ipm,73.21,poin,2026,tidak,tidak,ipm_2026
+Papua Barat,Papua,ipm,69.3,poin,2026,tidak,tidak,ipm_2026
+Papua Barat Daya,Papua,ipm,71.28,poin,2026,tidak,tidak,ipm_2026
+Papua,Papua,ipm,75.27,poin,2026,tidak,tidak,ipm_2026
+Papua Selatan,Papua,ipm,70.11,poin,2026,tidak,tidak,ipm_2026
+Papua Tengah,Papua,ipm,60.95,poin,2026,tidak,tidak,ipm_2026
+Papua Pegunungan,Papua,ipm,55.25,poin,2026,tidak,tidak,ipm_2026

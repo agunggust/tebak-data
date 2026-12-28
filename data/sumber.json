@@ -1,0 +1,40 @@
+{
+  "diakses": "2026-12-28",
+  "tabel": {
+    "kendaraan_2025": {
+      "judul": "Jumlah Kendaraan Bermotor Menurut Provinsi dan Jenis Kendaraan (unit), 2025",
+      "penerbit": "Badan Pusat Statistik",
+      "sumber_asli": "Kepolisian Negara Republik Indonesia",
+      "diperbarui_bps": "2026-02-23",
+      "url": "https://www.bps.go.id/id/statistics-table/3/VjJ3NGRGa3dkRk5MTlU1bVNFOTVVbmQyVURSTVFUMDkjMyMwMDAw/jumlah-kendaraan-bermotor-menurut-provinsi-dan-jenis-kendaraan--unit-.html?year=2025"
+    },
+    "kendaraan_2024": {
+      "judul": "Jumlah Kendaraan Bermotor Menurut Provinsi dan Jenis Kendaraan (unit), 2024",
+      "penerbit": "Badan Pusat Statistik",
+      "diperbarui_bps": "2026-01-20",
+      "catatan": "Hanya untuk cek kewajaran, tidak dipakai di game",
+      "url": "https://www.bps.go.id/id/statistics-table/3/VjJ3NGRGa3dkRk5MTlU1bVNFOTVVbmQyVURSTVFUMDkjMyMwMDAw/jumlah-kendaraan-bermotor-menurut-provinsi-dan-jenis-kendaraan--unit-.html?year=2024"
+    },
+    "penduduk_2025": {
+      "judul": "Penduduk, Laju Pertumbuhan Penduduk, Distribusi Persentase Penduduk, Kepadatan Penduduk, Rasio Jenis Kelamin Penduduk Menurut Provinsi, 2025",
+      "penerbit": "Badan Pusat Statistik",
+      "sumber_asli": "Badan Pusat Statistik dan Kementerian Dalam Negeri",
+      "diperbarui_bps": "2025-05-02",
+      "url": "https://www.bps.go.id/id/statistics-table/3/V1ZSbFRUY3lTbFpEYTNsVWNGcDZjek53YkhsNFFUMDkjMyMwMDAw/jumlah-penduduk--laju-pertumbuhan-penduduk--distribusi-persentase-penduduk--kepadatan-penduduk--rasio-jenis-kelamin-penduduk-menurut-provinsi.html?year=2025"
+    },
+    "padi_2025": {
+      "judul": "Luas Panen, Produktivitas, dan Produksi Padi Menurut Provinsi, 2025",
+      "penerbit": "Badan Pusat Statistik",
+      "sumber_asli": "BPS, Survei Kerangka Sampel Area (KSA) dan Survei Ubinan",
+      "diperbarui_bps": "2026-02-12",
+      "url": "https://www.bps.go.id/id/statistics-table/3/WmpaNk1YbGFjR0pOUjBKYWFIQlBSU3MwVHpOVWR6MDkjMyMwMDAw/luas-panen--produktivitas--dan-produksi-padi-menurut-provinsi.html?year=2025"
+    },
+    "ipm_2026": {
+      "judul": "[Metode Baru] Indeks Pembangunan Manusia (IPM) menurut Provinsi (Umur Harapan Hidup Hasil Long Form SP2020), 2026",
+      "penerbit": "Badan Pusat Statistik",
+      "sumber_asli": "Badan Pusat Statistik",
+      "diperbarui_bps": "2026-11-05",
+      "url": "https://www.bps.go.id/id/statistics-table/2/MjIwNyMy/ipm--uhh-lf-sp2020---2026.html"
+    }
+  }
+}
