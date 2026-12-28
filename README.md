@@ -1,12 +1,14 @@
 # Tebak Data
 
+**Main langsung: [agunggust.github.io/tebak-data](https://agunggust.github.io/tebak-data/)**
+
 Game web ringan: dua provinsi muncul di papan penunjuk jalan, kamu tebak mana yang angkanya lebih tinggi. Semua angkanya data resmi Badan Pusat Statistik (BPS) untuk 38 provinsi, dan proses olah datanya bisa ditelusuri dari tabel mentah sampai layar game.
 
 **In English:** a small browser game where you guess which of two Indonesian provinces has the higher figure. It runs on official BPS (Statistics Indonesia) tables for all 38 provinces. The repo includes the raw tables, a cleaning script with reconciliation checks, a tidy dataset and automated tests. No server and no dependencies.
 
 ## Cara main
 
-Buka `index.html` di browser. Tidak perlu instalasi atau server.
+Buka [link mainnya](https://agunggust.github.io/tebak-data/), atau unduh repo ini lalu buka `index.html` di browser. Tidak perlu instalasi atau server.
 
 1. Pilih topik, atau biarkan **Campur semua**.
 2. Pilih provinsi yang menurutmu angkanya lebih tinggi. Bisa diklik, bisa juga pakai panah kiri dan kanan.
